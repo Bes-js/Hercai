@@ -1,0 +1,20 @@
+name: 🌐 Translation / Localization
+description: Improve an existing language or request a new UI/voice language
+title: "[i18n]: "
+labels: ["localization"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language & Locale Code
+      placeholder: e.g. Deutsch (de-DE), Français (fr-FR), Español (es-ES)
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Missing or Untranslated Strings
+      description: List any UI strings, cursor labels, or voice replies that need improvement.
+    validations:
+      required: true

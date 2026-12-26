@@ -1,0 +1,39 @@
+- name: bug
+  color: "D92626"
+  description: Something isn't working as expected
+- name: enhancement
+  color: "1F6FEB"
+  description: New feature or UX improvement
+- name: triage
+  color: "FBCA04"
+  description: Needs reproduction or initial review
+- name: localization
+  color: "0E8A16"
+  description: Multilingual UI, STT, or TTS translations
+- name: dynamic-island
+  color: "111318"
+  description: Fused AMOLED Dynamic Island & Tray UI
+- name: mascot
+  color: "E62E2D"
+  description: Sculpted desktop companion & 1:1 voice lip-sync
+- name: voice-stt-tts
+  color: "8957E5"
+  description: Speech recognition, wake word, AEC & TTS output
+- name: providers
+  color: "0075CA"
+  description: AI providers, CLI subscriptions, local models & routing
+- name: automation
+  color: "D93F0B"
+  description: AI cursor, AX/DOM/OCR perception, scrolling & macOS tools
+- name: security
+  color: "B60205"
+  description: Privacy Shield, permissions & safety controls
+- name: documentation
+  color: "5319E7"
+  description: README, guides, screenshots & Homebrew docs
+- name: good first issue
+  color: "7057FF"
+  description: Great starting point for new open-source contributors
+- name: help wanted
+  color: "008672"
+  description: Community contributions are especially welcome

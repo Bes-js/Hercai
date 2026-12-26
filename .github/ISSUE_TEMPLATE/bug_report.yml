@@ -1,0 +1,75 @@
+name: 🐛 Bug Report
+description: Report an unexpected behavior, crash, or automation bug in Hercai
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Hercai**! Please fill out the details below so we can reproduce and fix the issue quickly.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: e.g., Dynamic Island did not expand when saying "Hercai" in Chrome...
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps or voice command used.
+      placeholder: |
+        1. Open Safari / YouTube
+        2. Trigger Hercai with Option ⌥
+        3. Say "..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: macos
+    attributes:
+      label: macOS Version
+      options:
+        - macOS 15 (Sequoia)
+        - macOS 16 / 26 (Tahoe)
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Active AI Provider
+      options:
+        - Codex CLI
+        - Claude Code CLI
+        - Antigravity CLI
+        - Cerebras
+        - Groq
+        - OpenRouter
+        - Google Gemini
+        - NVIDIA NIM
+        - Anthropic Claude
+        - OpenAI
+        - Ollama
+        - Local llama-server
+    validations:
+      required: true
+
+  - type: input
+    id: model_and_lang
+    attributes:
+      label: Model & App Language
+      description: Which model ID and app language were selected?
+      placeholder: e.g. gpt-6-luna · en-US (or tr-TR)
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots / Logs (Optional)
+      description: Drag & drop screenshots or paste redacted logs. Never include API keys!
+      placeholder: Paste logs or screenshots here...

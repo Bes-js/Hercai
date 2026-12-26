@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+.swiftpm/
+.vscode
+dist/
+*.dmg
+*.xcuserstate
+*.xcodeproj/
+DerivedData/
+
+# Never commit local secrets, certificates, or user configs
+.env
+.env.*
+providers.json
+*.p12
+*.cer
+*.pem
+*.key

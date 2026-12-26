@@ -1,0 +1,36 @@
+name: ✨ Feature Request
+description: Suggest a new capability, AI provider, voice engine, or UX improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - Dynamic Island & Tray UI
+        - Desktop Companion Mascot
+        - AI Cursor & Desktop Automation
+        - AI Providers & Models
+        - Voice Recognition (STT) & Speech (TTS)
+        - Shortcuts, Routines & .hercai Skill Packs
+        - Privacy & Security
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What workflow or pain point would this solve?
+      placeholder: I would love Hercai to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how you'd like this feature to work.
+      placeholder: Optional mockups, shortcut ideas, or API references...
